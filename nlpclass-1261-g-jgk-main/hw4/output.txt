@@ -1,0 +1,10 @@
+0||Alimentum is not family - friendly . It is located in the city centre .
+1||Alimentum is located in the city centre near Burger King . It is not family - friendly .
+2||Alimentum is a family friendly restaurant located in the city centre .
+3||Alimentum is a family friendly restaurant located in the city centre near Burger King .
+4||Alimentum is not family - friendly . It is located in the riverside area .
+5||Alimentum is a non - family - friendly restaurant located near Burger King .
+6||Alimentum is a family friendly restaurant located in the riverside area .
+7||Alimentum is a family friendly restaurant located near Burger King .
+8||Aromi is a family friendly Chinese coffee shop with a customer rating of 1 out of 5 . It is located in the riverside area .
+9||Aromi is a family friendly Chinese coffee shop with a customer rating of 3 out of 5 . It is located in the riverside area .

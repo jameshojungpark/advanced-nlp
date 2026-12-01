@@ -1,0 +1,16 @@
+pip
+wheel
+setuptools
+numpy
+notebook
+jupyter_contrib_nbextensions
+jupyter_nbextensions_configurator
+transformers
+torch>=2.0.1
+datasets~=2.12.0
+pyarrow<21
+fsspec<=2023.9.2
+tqdm
+sacrebleu
+accelerate
+peft

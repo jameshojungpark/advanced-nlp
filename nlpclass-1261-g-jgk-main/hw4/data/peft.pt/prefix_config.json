@@ -1,0 +1,10 @@
+{
+  "basemodel": "distilgpt2",
+  "num_virtual_tokens": 5,
+  "trained_with_prefix_projection": true,
+  "prefix_hidden": 512,
+  "input_format": {
+    "prompt": "Convert the following table into English text: ",
+    "separator": "\nEnglish text:"
+  }
+}

@@ -1,0 +1,3 @@
+- Ran experiments on the first 300 dev sentences comparing greedy search, beam search, different length normalisation values (α) and ensembles of 1, 2 and 5 checkpoints.
+- Chose the final settings, which scored 16.5894 BLEU on the full dev set.
+- Wrote a portion of the report.
